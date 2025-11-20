@@ -1,0 +1,14 @@
+// Ejemplo simple de código de alto nivel
+// Suma de dos números
+
+int main() {
+    int a;
+    int b;
+    int resultado;
+    
+    a = 10;
+    b = 20;
+    resultado = a + b;
+    
+    return resultado;
+}
